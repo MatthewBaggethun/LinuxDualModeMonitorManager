@@ -61,3 +61,7 @@ The current implementation assumes:
 - Secondary resolution: 1920x1080
 - Secondary refresh rate: 144Hz
 - Secondary orientation: Left
+
+## Manual Adjustments
+
+The python script is hard-coded to work for my setup, but can be easily altered to suit other desktop environments. You have to be able to read and write python to get your specific functionality out of this utility. Any AI should be sufficient for your specific use-case.
