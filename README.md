@@ -28,7 +28,7 @@ Automatically restores monitor configurations after display mode changes.
 Clone the repository:
 
 ```bash
-git clone https://github.com/MatthewBaggethun/linux-mint-monitor-manager.git
+git clone https://github.com/MatthewBaggethun/LinuxDualModeMonitorManager.git
 ```
 
 Enter the directory:
@@ -44,7 +44,7 @@ chmod +x install.sh
 ./install.sh
 ```
 
-Log out and back in to activate automatic startup.
+The python script should activate after installation and after startup. If not, log out and back in to activate automatic startup.
 
 ## Uninstallation
 
