@@ -28,7 +28,7 @@ Automatically restores monitor configurations after display mode changes.
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/linux-mint-monitor-manager.git
+git clone https://github.com/MatthewBaggethun/linux-mint-monitor-manager.git
 ```
 
 Enter the directory:
